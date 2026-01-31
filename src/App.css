@@ -1,0 +1,30 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px 50px;
+  background: linear-gradient(to right, #e0f7ff, #f5fbff);
+}
+
+
+
+.title {
+  text-align: center;
+  padding: 25px 20px;
+  margin-bottom: 30px;
+  border-radius: 14px;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: Black;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 25px;
+  align-items: start;
+}

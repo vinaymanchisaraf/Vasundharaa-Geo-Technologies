@@ -1,0 +1,67 @@
+.container {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  background: #f4f6f8;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.inputContainer {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input, select {
+  padding: 8px;
+  flex: 1;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  background: #4cafef;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.todoItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  margin: 6px 0;
+  background: white;
+  border-radius: 4px;
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.active {
+
+  background-color: #2e7d32;
+}
+.inputContainer {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.inputContainer input,
+.inputContainer select {
+  flex: 1;
+}
